@@ -17,7 +17,6 @@ class WorldGen:
         self.biome_map = [["" for _ in range(width)] for _ in range(height)]
         self.elevation_map = [[0 for _ in range(width)] for _ in range(height)]
         self.precipitation_map = [[0 for _ in range(width)] for _ in range(height)]
-        self.emoji_map = [["" for _ in range(width)] for _ in range(height)]
 
     def get_seed(self):
         return self.seed

@@ -1,6 +1,5 @@
 from worldgen import WorldGen
 import biomes as biomes
-import os
 
 def main():
     width = 20
