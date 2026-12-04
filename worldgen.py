@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import random
 import biomes as biomes
 from PIL import Image, ImageDraw
@@ -118,10 +119,12 @@ class WorldGen:
         
         Important: cell size should be the same dimensions as the image. 
         The default is 64 because the assets are 64x64 pixels."""
+
+        p = Path(__name__).resolve()
         
-        root_dir = "C:/Users/Lyle/Documents/Python/tobys-world"
-        assets = f"{root_dir}/worldgen/assets/"
-        save_path = f"{root_dir}/static/img/{self.seed}.png"
+        root_dir = p.parent
+        assets = root_dir / "assets"
+        save_path = root_dir / "saved_worlds" / f"{self.seed}.png"
 
         img_width = self.width * cell_size
         img_height = self.height * cell_size
